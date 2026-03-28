@@ -1,0 +1,41 @@
+{
+  "version": "1.0.0",
+  "lastScanned": 1774664654197,
+  "projectRoot": "/Users/leejh/Desktop/idea",
+  "techStack": {
+    "languages": [],
+    "frameworks": [],
+    "packageManager": null,
+    "runtime": null
+  },
+  "build": {
+    "buildCommand": null,
+    "testCommand": null,
+    "lintCommand": null,
+    "devCommand": null,
+    "scripts": {}
+  },
+  "conventions": {
+    "namingStyle": null,
+    "importStyle": null,
+    "testPattern": null,
+    "fileOrganization": null
+  },
+  "structure": {
+    "isMonorepo": false,
+    "workspaces": [],
+    "mainDirectories": [],
+    "gitBranches": null
+  },
+  "customNotes": [],
+  "directoryMap": {},
+  "hotPaths": [
+    {
+      "path": "idea.md",
+      "accessCount": 1,
+      "lastAccessed": 1774664729777,
+      "type": "file"
+    }
+  ],
+  "userDirectives": []
+}
